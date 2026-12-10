@@ -8,11 +8,11 @@ export default defineEvent({
   name: "Camille",
   badge: { big: "30", small: "ans" },
   title: "Les 30 ans de Camille",
-  description: "Samedi 31 octobre, 20h, chez moi. Viens fêter mes 30 ans !",
+  description: "Samedi 6 mars, 20h, chez moi. Viens fêter mes 30 ans !",
 
   date: {
-    start: "2026-10-31T20:00:00+01:00",
-    end: "2026-11-01T02:00:00+01:00",
+    start: "2027-03-06T20:00:00+01:00",
+    end: "2027-03-07T02:00:00+01:00",
     timeZone: "Europe/Paris",
   },
 
@@ -66,7 +66,7 @@ export default defineEvent({
       non: "Snif. On trinquera à ta santé quand même.",
     },
     pollIntro: "coche ce que tu ramènes, merci beaucoup d'avance boss 😝",
-    vinyl: "31.10 · 30 ANS",
+    vinyl: "06.03 · 30 ANS",
     outro: ["À", "samedi"],
   },
 
