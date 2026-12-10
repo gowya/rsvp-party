@@ -12,7 +12,7 @@
     "@gsap/react": "^2.1.2",
     "@neondatabase/serverless": "^1.2.0",
     "gsap": "^3.15.0",
-    "next": "16.4.2",
+    "next": "16.5.1",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "server-only": "^0.0.1",
@@ -24,9 +24,9 @@
     "@types/react-dom": "^19",
     "@types/three": "^0.186.0",
     "eslint": "^9",
-    "eslint-config-next": "16.4.2",
+    "eslint-config-next": "16.5.1",
     "typescript": "^5"
   },
   "license": "MIT",
-  "description": "Site d'invitation anim\u00e9 pour une f\u00eate : r\u00e9ponses en direct, qui ram\u00e8ne quoi, playlist, admin"
+  "description": "Site d'invitation animé pour une fête : réponses en direct, qui ramène quoi, playlist, admin"
 }
