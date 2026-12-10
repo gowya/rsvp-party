@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://vivement.vercel.app/apercu.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Deux invitations sur téléphone : un anniversaire avec une boule disco, un mariage avec une bague">
+<meta property="og:image:alt" content="Deux invitations sur téléphone : un anniversaire avec une boule disco, un mariage avec les mariés qui dansent">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 17a14 14 0 0 1 28 0z' fill='%23ffb347'/%3E%3Cpath d='M3 19h26l-1 3H4zM6 24h20l-3 3H9z' fill='%23ff6b4a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -176,11 +176,12 @@ header .btn{min-height:44px;padding:6px 18px;font-size:16px}
 .disc[data-look=disco] .boule::before{height:44px}
 .disc[data-look=arche] .boule{top:34%}
 .disc[data-look=blocs] .boule{top:26%;width:140px}
-/* La bague du mariage, le pendant de la boule */
-.bague{position:absolute;z-index:1;left:50%;top:50%;width:80%;aspect-ratio:1;translate:-50% -50%}
-.bague canvas{display:block;width:100%;height:100%}
-.disc[data-look=arche] .bague,.door .bague{top:auto;bottom:3%;width:86%;translate:-50% 0}
-.disc[data-look=blocs] .bague{width:176px}
+/* Les mariés sur leur boîte à musique, le pendant de la boule */
+.maries{position:absolute;z-index:1;left:50%;top:50%;width:92%;aspect-ratio:1;translate:-50% -50%;background:url(maries.webp) center/100% no-repeat}
+.maries.on{background:none}
+.maries canvas{display:block;width:100%;height:100%}
+.disc[data-look=arche] .maries,.door .maries{top:auto;bottom:2%;width:98%;translate:-50% 0}
+.disc[data-look=blocs] .maries{width:190px}
 /* Écrans de fonctionnalité */
 .scr{min-height:100%;padding:50px 18px 26px;text-align:left;background:var(--paper)}
 .scr small{font-size:14px;font-weight:600}
@@ -455,7 +456,7 @@ details p{padding-right:0}
 <symbol id="i-Micro" viewBox="0 0 130 150" overflow="visible"><g stroke="var(--illus-ink)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(32 62 70)"><path d="M50 62 H76 L71 138 Q63 143 55 138 Z" fill="var(--illus-fill)" /><rect x="60" y="80" width="6" height="14" rx="3" fill="var(--illus-paper)" /><circle cx="63" cy="32" r="25" fill="var(--illus-paper)" /><path d="M42 18 L78 52 M50 11 L86 42 M39 32 L65 57 M84 18 L48 52 M76 11 L40 42 M87 32 L61 57" fill="none" stroke-width="1.3" /><circle cx="63" cy="32" r="25" fill="none" /><rect x="44" y="52" width="38" height="12" rx="4" fill="var(--illus-heart)" /></g><path d="M22 44 V18 L40 12 V38" fill="none" stroke-width="2.6" /><ellipse cx="17" cy="45" rx="6" ry="4.6" fill="var(--illus-ink)" transform="rotate(-18 17 45)"/><ellipse cx="35" cy="39" rx="6" ry="4.6" fill="var(--illus-ink)" transform="rotate(-18 35 39)"/><path d="M112 88 Q113.44 94.56 120 96 Q113.44 97.44 112 104 Q110.56 97.44 104 96 Q110.56 94.56 112 88 Z" fill="var(--illus-spark)" /><path d="M0 0.62 C-0.95 0 -1.05 -0.62 -0.52 -0.88 C-0.2 -1.03 0 -0.82 0 -0.62 C0 -0.82 0.2 -1.03 0.52 -0.88 C1.05 -0.62 0.95 0 0 0.62 Z" transform="translate(22 84) scale(7)" fill="var(--illus-heart)" vector-effect="non-scaling-stroke"/></g></symbol>
 <symbol id="i-Auto" viewBox="0 0 170 120" overflow="visible"><g stroke="var(--illus-ink)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="62" y="10" width="30" height="18" rx="3" fill="var(--illus-heart)" /><rect x="94" y="14" width="24" height="14" rx="3" fill="var(--illus-spark)" /><path d="M54 29 H124" fill="none" /><path d="M10 92 V72 C10 64 18 62 30 60 L48 36 Q51 32 56 32 H116 Q121 32 125 36 L144 60 C156 62 162 68 162 78 V92 Q162 96 158 96 H14 Q10 96 10 92 Z" fill="var(--illus-fill)" /><path d="M42 60 L56 40 H84 V60 Z" fill="var(--illus-paper)" /><path d="M91 40 H115 L131 60 H91 Z" fill="var(--illus-paper)" /><path d="M88 62 V94 M96 70 H104" fill="none" stroke-width="1.6" /><rect x="152" y="70" width="10" height="9" rx="3" fill="var(--illus-spark)" /><circle cx="44" cy="96" r="15" fill="var(--illus-ink)" /><circle cx="128" cy="96" r="15" fill="var(--illus-ink)" /><circle cx="44" cy="96" r="6" fill="var(--illus-paper)" /><circle cx="128" cy="96" r="6" fill="var(--illus-paper)" /><path d="M22 17 Q23.26 22.74 29 24 Q23.26 25.26 22 31 Q20.74 25.26 15 24 Q20.74 22.74 22 17 Z" fill="var(--illus-spark)" /></g></symbol>
 <symbol id="i-Trophee" viewBox="0 0 130 140" overflow="visible"><g stroke="var(--illus-ink)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M34 28 H14 C12 54 24 66 42 68 M96 28 H116 C118 54 106 66 88 68" fill="none" stroke-width="7" /><path d="M34 28 H14 C12 54 24 66 42 68 M96 28 H116 C118 54 106 66 88 68" fill="none" stroke-width="3" stroke="var(--illus-paper)"/><path d="M32 16 H98 C100 54 90 80 65 84 C40 80 30 54 32 16 Z" fill="var(--illus-spark)" /><rect x="28" y="10" width="74" height="10" rx="4" fill="var(--illus-paper)" /><path d="M58 84 H72 L75 106 H55 Z" fill="var(--illus-paper)" /><rect x="42" y="106" width="46" height="9" rx="2" fill="var(--illus-paper)" /><rect x="34" y="115" width="62" height="18" rx="3" fill="var(--illus-fill)" /><path d="M65 31 Q68.06 44.94 82 48 Q68.06 51.06 65 65 Q61.94 51.06 48 48 Q61.94 44.94 65 31 Z" fill="var(--illus-heart)" /><path d="M54 124 H76" fill="none" stroke-width="2.4" stroke="var(--illus-paper)"/><path d="M118 86 Q119.08 90.92 124 92 Q119.08 93.08 118 98 Q116.92 93.08 112 92 Q116.92 90.92 118 86 Z" fill="var(--illus-spark)" /><path d="M12 89 Q13.26 94.74 19 96 Q13.26 97.26 12 103 Q10.74 97.26 5 96 Q10.74 94.74 12 89 Z" fill="var(--illus-spark)" /></g></symbol>
-<symbol id="i-Bague" viewBox="0 0 110 140" overflow="visible"><g stroke="var(--illus-ink)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="55" cy="96" r="33" fill="none" stroke-width="11"/><circle cx="55" cy="96" r="33" fill="none" stroke="#f6c244" stroke-width="7"/><path d="M36 14H74L88 30L55 66L22 30Z" fill="var(--illus-paper)"/><path d="M22 30H88M36 14L44 30L55 14L66 30L74 14M44 30L55 66L66 30" fill="none" stroke-width="1.5"/><path d="M98 50Q99.3 56.700 106 58Q99.300 59.300 98 66Q96.700 59.300 90 58Q96.700 56.700 98 50Z" fill="var(--illus-spark)"/></g></symbol>
+<symbol id="i-Maries" viewBox="0 0 100 100"><image href="maries.webp" width="100" height="100"/></symbol>
 </defs></svg>
 
 <header><div class="wrap">
@@ -596,7 +597,7 @@ details p{padding-right:0}
   <div class="real">
     <figure><div class="poster own anniv" aria-hidden="true"><span class="s"></span><span class="boule"><canvas></canvas></span><b>18 ans</b><em>Tu viens ?</em></div>
       <figcaption><h3>Un anniversaire, 18 ans</h3><p>Un coucher de soleil qui descend avec la page, une boule disco, et une liste pour savoir qui ramène les chips.</p></figcaption></figure>
-    <figure><div class="poster own noces" aria-hidden="true"><b>Ils se disent <i>oui</i></b><div class="door"><span class="bague"><canvas></canvas></span></div></div>
+    <figure><div class="poster own noces" aria-hidden="true"><b>Ils se disent <i>oui</i></b><div class="door"><span class="maries"><canvas></canvas></span></div></div>
       <figcaption><h3>Un mariage, sur deux jours</h3><p>Deux lieux et un hôtel à remplir. Les foyers répondent en une fois, et le menu reste secret jusqu’au soir.</p></figcaption></figure>
   </div>
 </div></section>
@@ -649,13 +650,13 @@ const THEMES={
 const FONTS={moderne:['Moderne','"Bricolage Grotesque",sans-serif',800],ronde:['Ronde','"Caprasimo",serif',400],gravee:['Gravée','"Cormorant Garamond",serif',600],main:['Manuscrite','"Parisienne",cursive',400]};
 // Cinq décors, un par type d’événement au départ, interchangeables dans l’atelier
 const LOOKS={disco:'Boule disco',arche:'Arche',vagues:'Bord de l’eau',carte:'Carte postale',blocs:'Affiche'};
-const ILLUS={Bague:['La bague','0 0 110 140'],Demande:['La demande','0 0 200 240'],CoupleDanse:['La danse','0 0 200 240'],FlamantsCoeur:['Les flamants','0 0 240 230'],Bouquet:['Le bouquet','0 0 140 170'],Gateau:['Le gâteau','0 0 120 150'],BouleDisco:['La boule disco','0 0 110 140'],Cocktails:['Les cocktails','0 0 130 110'],Colombes:['Les colombes','0 0 140 80'],Alliances:['Les alliances','0 0 120 110'],Enveloppe:['L’enveloppe','0 0 140 110'],
+const ILLUS={Maries:['Les mariés','0 0 100 100'],Demande:['La demande','0 0 200 240'],CoupleDanse:['La danse','0 0 200 240'],FlamantsCoeur:['Les flamants','0 0 240 230'],Bouquet:['Le bouquet','0 0 140 170'],Gateau:['Le gâteau','0 0 120 150'],BouleDisco:['La boule disco','0 0 110 140'],Cocktails:['Les cocktails','0 0 130 110'],Colombes:['Les colombes','0 0 140 80'],Alliances:['Les alliances','0 0 120 110'],Enveloppe:['L’enveloppe','0 0 140 110'],
  Copains:['Les copains','0 0 200 240'],Ballons:['Les ballons','0 0 130 170'],Bougies:['Le gâteau à bougies','0 0 130 140'],Cadeau:['Le cadeau','0 0 120 130'],Vinyle:['Le vinyle','0 0 150 130'],Pizza:['La pizza','0 0 120 140'],Chapeau:['Le chapeau pointu','0 0 110 140'],Landau:['Le landau','0 0 150 140'],Ourson:['L’ourson','0 0 130 160'],Bateau:['Le bateau','0 0 140 140'],Valise:['La valise','0 0 130 130'],Lunettes:['Les lunettes','0 0 160 90'],Palmier:['Le palmier','0 0 140 160'],Micro:['Le micro','0 0 130 150'],Trophee:['Le trophée','0 0 130 140']};
 const VB={...Object.fromEntries(Object.entries(ILLUS).map(([k,v])=>[k,v[1]])),Auto:'0 0 170 120',TourChampagne:'0 0 130 150',Voiture:'0 0 170 120',Enveloppe:'0 0 140 110',Panneau:'0 0 100 140',Appareil:'0 0 130 100'};
 // Un type d’événement règle le ton (tu ou vous), les champs, le programme, le décor et les valeurs de départ
 const KINDS={
  anniv:{n:'Anniversaire',tu:1,l:['Prénom','Âge fêté'],sub:a=>a?`fête ses ${a} ans`:'fête son anniversaire',prog:[['20 h','On ouvre la porte'],['21 h','Les pizzas arrivent'],['Minuit','Le gâteau']],props:['Cadeau','Ballons','Bougies','Vinyle'],draw:'BouleDisco Copains Ballons Bougies Vinyle'.split(' '),parade:'Copains Bougies BouleDisco Cadeau Ballons'.split(' '),d:{n1:'Camille',n2:'30',date:'2027-03-06',place:'Montpellier',look:'disco',theme:'disco',font:'moderne',illus:'BouleDisco',opts:['ramene','tenue','playlist']}},
- mariage:{n:'Mariage',l:['Premier prénom','Second prénom'],two:1,sub:()=>'se disent oui',prog:[['15 h 30','La cérémonie'],['17 h','Le vin d’honneur'],['20 h','Le dîner, puis la piste']],props:['Voiture','Demande','Gateau','Bouquet'],draw:'Bague Demande CoupleDanse FlamantsCoeur Bouquet'.split(' '),parade:'CoupleDanse BouleDisco Cocktails FlamantsCoeur Voiture'.split(' '),d:{n1:'Inès',n2:'Tom',date:'2027-06-19',place:'Uzès',look:'arche',theme:'arc',font:'ronde',illus:'Bague',opts:['chambres','menu']}},
+ mariage:{n:'Mariage',l:['Premier prénom','Second prénom'],two:1,sub:()=>'se disent oui',prog:[['15 h 30','La cérémonie'],['17 h','Le vin d’honneur'],['20 h','Le dîner, puis la piste']],props:['Voiture','Demande','Gateau','Bouquet'],draw:'Maries Demande CoupleDanse FlamantsCoeur Bouquet'.split(' '),parade:'CoupleDanse BouleDisco Cocktails FlamantsCoeur Voiture'.split(' '),d:{n1:'Inès',n2:'Tom',date:'2027-06-19',place:'Uzès',look:'arche',theme:'arc',font:'ronde',illus:'Maries',opts:['chambres','menu']}},
  bapteme:{n:'Baptême',l:['Prénom','Ce qu’on fête'],sub:a=>a||'fête son baptême',prog:[['11 h','La cérémonie'],['12 h 30','Le déjeuner au jardin'],['16 h','Le goûter']],props:['Landau','Ballons','Cadeau','Bateau'],draw:'Ourson Landau Bateau Ballons Colombes'.split(' '),parade:'Ourson Landau Ballons Bateau Cadeau'.split(' '),d:{n1:'Sacha',n2:'fête son baptême',date:'2027-05-16',place:'Vannes',look:'vagues',theme:'mer',font:'gravee',illus:'Ourson',opts:['covoit','photos']}},
  evjf:{n:'EVJF et EVG',tu:1,l:['Prénom','Ce qu’on fête'],sub:a=>a||'se marie bientôt',prog:[['10 h','Le train, voiture 7'],['14 h','La surprise'],['21 h','Le dîner, puis on danse']],props:['Valise','Cocktails','Copains','Appareil'],draw:'Palmier Lunettes Valise Cocktails Copains'.split(' '),parade:'Copains Palmier Cocktails Valise Lunettes'.split(' '),d:{n1:'Lina',n2:'se marie bientôt',date:'2027-04-24',place:'Biarritz',look:'carte',theme:'salins',font:'main',illus:'Palmier',opts:['tenue','cagnotte','photos']}},
  equipe:{n:'Soirée d’équipe',l:['Nom de l’équipe','Ce qu’on fête'],sub:a=>a||'fait la fête',prog:[['18 h 30','L’accueil'],['19 h 30','Le dîner'],['21 h 30','Le karaoké']],props:['Trophee','Copains','Vinyle','Pizza'],draw:'Micro Trophee Copains Pizza Cocktails'.split(' '),parade:'Copains Micro Trophee Pizza Vinyle'.split(' '),d:{n1:'Studio Nord',n2:'fête ses dix ans',date:'2027-01-21',place:'Lille',look:'blocs',theme:'cobalt',font:'moderne',illus:'Micro',opts:['covoit','playlist']}}
@@ -675,7 +676,7 @@ const drafts={};
 let S={...DEF},answered='';
 try{const h=JSON.parse(decodeURIComponent(location.hash.slice(1)||'{}'));for(const k in DEF)if(k!=='opts'&&typeof h[k]==='string')S[k]=h[k].slice(0,30);if(Array.isArray(h.opts))S.opts=h.opts.filter(o=>Object.hasOwn(OPTS,o))}catch{}
 const ok=(o,k,d)=>{if(!Object.hasOwn(o,S[k]))S[k]=d};
-ok(KINDS,'kind','anniv');ok(FONTS,'font','moderne');ok(LOOKS,'look',KINDS[S.kind].d.look);ok(ILLUS,'illus','BouleDisco');if(S.theme!=='libre')ok(THEMES,'theme','disco');
+if(S.illus==='Bague')S.illus='Maries';ok(KINDS,'kind','anniv');ok(FONTS,'font','moderne');ok(LOOKS,'look',KINDS[S.kind].d.look);ok(ILLUS,'illus','BouleDisco');if(S.theme!=='libre')ok(THEMES,'theme','disco');
 if(!/^#[0-9a-f]{6}$/i.test(S.color))S.color=DEF.color;if(S.aud!=='planner')S.aud='couple';if(!/^\d{4}-\d\d-\d\d$/.test(S.date))S.date=DEF.date;
 
 const lum=h=>{const c=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);return .2126*c[0]+.7152*c[1]+.0722*c[2]};
@@ -723,7 +724,7 @@ const EV=[
  {kind:'anniv',got:22,all:60,todo:'Faire valider le programme'}
 ].map(({got,all,todo,kind,...o})=>({got,all,todo,s:{kind,...KINDS[kind].d,...o}})).sort((a,b)=>a.s.date<b.s.date?-1:1);
 // Les deux dessins qui tournent pour de vrai
-const TURN={BouleDisco:'<span class="boule"><canvas></canvas></span>',Bague:'<span class="bague"><canvas></canvas></span>'};
+const TURN={BouleDisco:'<span class="boule"><canvas></canvas></span>',Maries:'<span class="maries"><canvas></canvas></span>'};
 // ---------- Les écrans de fonctionnalité, chacun dans la fête qui lui va ----------
 const put=(id,k,o,html,deco='')=>{const d={...KINDS[k].d,...o},e=$(id);e.style.cssText=skin(THEMES[d.theme]);
  const y=e.querySelector('.inv')?.scrollTop||0;
@@ -783,50 +784,15 @@ function ball(c,t){
   g.fillStyle=`rgb(${tints[q.t].map(v=>Math.min(255,v*k+255*shine*light)|0)})`;g.beginPath();
   for(const [u,v] of [[-1,-1],[1,-1],[1,1],[-1,1]]){const e=at(q.p+u*q.d,a+v*q.w);g.lineTo(N/2+e[0]*R*.985,N/2+e[1]*R*.985)}g.fill()}
 }
-// La bague : un anneau d’or, un diamant taillé, et une monture entre les deux
-const ringP=(r,y,a)=>[r*Math.sin(a),y,r*Math.cos(a)],T2=2*Math.PI,band=[],gem=[],claw=[];
-{const facet=(to,...pts)=>to.push({pts,r:Math.random(),t:Math.floor(Math.random()*7)});
- // L’anneau
- const A=36,B=8,o=(i,j)=>{const a=i/A*T2,b=(j+.5)/B*T2,r=.6+.085*Math.cos(b);return[r*Math.sin(a),-.36+r*Math.cos(a),.12*Math.sin(b)]};
- for(let i=0;i<A;i++)for(let j=0;j<B;j++)facet(band,o(i,j),o(i,j+1),o(i+1,j+1),o(i+1,j));
- // Le diamant : table, couronne, pavillon
- const t=i=>ringP(.27,.9,i/8*T2),m=i=>ringP(.41,.8,(i+.5)/8*T2),g=i=>ringP(.52,.64,i/16*T2),l=i=>ringP(.28,.37,(i+.5)/8*T2),end=[0,.1,0];
- facet(gem,...[0,1,2,3,4,5,6,7].map(t));
- for(let i=0;i<8;i++){facet(gem,t(i),m(i),t(i+1));facet(gem,t(i),m(i-1),g(2*i),m(i));facet(gem,m(i),g(2*i),g(2*i+1));facet(gem,m(i),g(2*i+1),g(2*i+2));
-  facet(gem,g(2*i),l(i),g(2*i+1));facet(gem,g(2*i+1),l(i),g(2*i+2));facet(gem,g(2*i),l(i-1),end,l(i))}
- // La monture
- for(let i=0;i<8;i++)facet(claw,ringP(.2,.29,i/8*T2),ringP(.09,.1,i/8*T2),ringP(.09,.1,(i+1)/8*T2),ringP(.2,.29,(i+1)/8*T2));
-}
-function ring(c,t){
- const g=c.getContext('2d'),N=c.clientWidth*Math.min(devicePixelRatio,2)|0;if(!N)return;if(c.width!==N)c.width=c.height=N;
- const C=Math.cos(spin),Z=Math.sin(spin),K=N*.48,ice=['#ffffff',t.paper,'#ffffff',t.s[0],t.a[1],t.pop,t.s[0]].map(rgb),gold=[246,194,68];
- const see=list=>list.map(f=>{
-  const p=f.pts.map(([x,y,z])=>{const X=x*C+z*Z,q=z*C-x*Z;return[X,y*.96-q*.28,q*.96+y*.28]});
-  // Normale du polygone : les facettes de dos ne sont pas dessinées
-  let nx=0,ny=0,nz=0;p.forEach((a,i)=>{const b=p[(i+1)%p.length];nx+=(a[1]-b[1])*(a[2]+b[2]);ny+=(a[2]-b[2])*(a[0]+b[0]);nz+=(a[0]-b[0])*(a[1]+b[1])});
-  const d=Math.hypot(nx,ny,nz)||1;return{f,p,n:[nx/d,ny/d,nz/d],z:p.reduce((s,a)=>s+a[2],0)/p.length}}).filter(q=>q.n[2]>.01).sort((a,b)=>a.z-b.z);
- const path=p=>{g.beginPath();p.forEach(a=>g.lineTo(N/2+a[0]*K,N/2-(a[1]+.07)*K));g.closePath()};
- const layers=[[see(band),1],[see(gem),0],[see(claw),1]];
- g.clearRect(0,0,N,N);g.lineJoin='round';g.strokeStyle=t.ink;
- for(const [faces,metal] of layers){
-  g.lineWidth=N*.022;for(const q of faces){path(q.p);g.stroke()}
-  for(const {f,p,n} of faces){
-   const light=Math.max(0,-.45*n[0]+.55*n[1]+.7*n[2]),env=.5+.5*Math.sin(6*n[0]+5*n[1]+(metal?0:f.r*4)),shine=Math.max(0,Math.sin(spin*3+f.r*6.3+n[0]*4))**10;
-   const k=metal?.7+.36*light+.12*env:.62+.28*light+.2*env,w=metal?Math.max(0,light-.82)*4:shine*.8,col=(metal?gold:ice[f.t]).map(v=>Math.min(255,v*k+(255-v*k)*Math.min(1,w))|0);
-   g.fillStyle=`rgb(${col})`;path(p);g.fill();
-   if(metal)g.strokeStyle=g.fillStyle;else g.strokeStyle=t.ink;g.lineWidth=metal?1:N*.005;g.stroke()}
-  g.strokeStyle=t.ink}
- // Trois éclats autour de la pierre
- for(const [x,y,s,h] of [[.74,.72,.13,0],[-.72,.46,.1,2],[.7,.2,.07,4]]){
-  const r=s*K*(.55+.45*Math.sin(spin*4+h)),X=N/2+x*K,Y=N/2-y*K,q=r*.18;
-  g.beginPath();g.moveTo(X,Y-r);g.quadraticCurveTo(X+q,Y-q,X+r,Y);g.quadraticCurveTo(X+q,Y+q,X,Y+r);g.quadraticCurveTo(X-q,Y+q,X-r,Y);g.quadraticCurveTo(X-q,Y-q,X,Y-r);g.closePath();
-  g.lineWidth=N*.016;g.stroke();g.fillStyle='#fff';g.fill()}
-}
-const balls=h=>h.querySelectorAll('.boule canvas,.bague canvas').forEach(c=>(c.parentNode.className==='bague'?ring:ball)(c,h.matches('.anniv')?THEMES.disco:h.matches('.noces')?THEMES.arc:now));
-const turn=n=>{if(!seen.size||calm.matches){run=false;return}spin+=Math.min(Math.max(n-last,0),50)/1000*.5;last=n;seen.forEach(balls);requestAnimationFrame(turn)};
+// Les mariés en 3D : le fichier n’est chargé que lorsqu’ils arrivent à l’écran. Avant, ou sans 3D, l’image fixe reste en place
+let paint,asked=false,dance=0;
+const couple=c=>{if(!paint){if(!asked){asked=true;const s=document.createElement('script');s.src='maries.js';s.onload=()=>{try{paint=lesMaries();seen.forEach(balls)}catch{}};document.head.append(s)}return}
+ paint(c,dance);c.parentNode.classList.add('on')};
+const balls=h=>{h.querySelectorAll('.boule canvas').forEach(c=>ball(c,h.matches('.anniv')?THEMES.disco:now));h.querySelectorAll('.maries canvas').forEach(couple)};
+const turn=n=>{if(!seen.size||calm.matches){run=false;return}const d=Math.min(Math.max(n-last,0),50)/1000;spin+=d*.5;if(paint&&[...seen].some(h=>h.querySelector('.maries')))dance+=d;last=n;seen.forEach(balls);requestAnimationFrame(turn)};
 const start=()=>{if(run||calm.matches)return;run=true;last=performance.now();requestAnimationFrame(turn)};
 calm.addEventListener('change',start);
-// La boule et la bague ne tournent que lorsqu’elles sont à l’écran
+// La boule et les mariés ne tournent que lorsqu’elles sont à l’écran
 const eye=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){seen.add(e.target);balls(e.target)}else seen.delete(e.target)});start()});
 addEventListener('resize',()=>seen.forEach(balls));
 
