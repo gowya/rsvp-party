@@ -462,7 +462,7 @@ details p{padding-right:0}
 <header><div class="wrap">
   <a class="logo" href="#haut"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 17a14 14 0 0 1 28 0z" fill="#ffa645"/><path d="M3 19h26l-1 3H4zM6 24h20l-3 3H9z" fill="#ff6b4a"/></svg>Vivement</a>
   <div class="seg" role="group" aria-label="Vous êtes"><button type="button" data-aud="couple">Particuliers</button><button type="button" data-aud="planner">Pros</button></div>
-  <nav aria-label="Sections"><a href="#demo">Démo</a><a href="#fonctions">Fonctionnalités</a><a href="#atelier">Personnalisation</a><a href="#tarifs">Tarifs</a><a href="#questions">Questions</a></nav>
+  <nav aria-label="Sections"><a href="#atelier">Personnalisation</a><a href="#demo">Démo</a><a href="#fonctions">Fonctionnalités</a><a href="#tarifs">Tarifs</a><a href="#questions">Questions</a></nav>
   <a class="btn" href="#atelier">Essayer</a>
 </div></header>
 
@@ -490,6 +490,35 @@ details p{padding-right:0}
   <div><b>Adresse protégée</b><span>elle s’affiche seulement après un oui</span></div>
   <div><b>49 €</b><span>payés une fois, pour un nombre d’invités illimité</span></div>
 </div></div>
+
+<section class="sec tint" id="atelier"><div class="wrap">
+  <h2 data-c="Votre fête, votre style" data-p="Un style par client, sous votre nom"></h2>
+  <p class="lead" data-c="Partez d’un événement, puis changez le décor, les couleurs, l’écriture et les dessins. L’aperçu suit chaque réglage." data-p="Partez d’un décor ou de la couleur exacte du client, choisissez les rubriques et signez du nom de votre agence."></p>
+  <div class="studio">
+    <div class="ctl">
+      <div class="steps-nav" role="group" aria-label="Réglages"><button type="button" data-pane="0">L’événement</button><button type="button" data-pane="1">Le style</button><button type="button" data-pane="2">Les rubriques</button></div>
+      <div class="pane">
+        <fieldset><legend>Vous fêtez</legend><div class="kinds"></div></fieldset>
+        <div class="fields">
+          <label><span id="l1"></span><input id="n1" maxlength="16" autocomplete="off"></label>
+          <label><span id="l2"></span><input id="n2" maxlength="24" autocomplete="off"></label>
+          <label>Date<input id="date" type="date"></label>
+          <label>Lieu<input id="place" maxlength="28" autocomplete="off"></label>
+          <label class="full" data-only="planner">Votre agence, affichée à la place de Vivement<input id="agency" maxlength="30" autocomplete="off"></label>
+        </div>
+      </div>
+      <div class="pane">
+        <fieldset><legend>Décor</legend><div class="picks own" id="looks"></div></fieldset>
+        <fieldset><legend>Couleurs</legend><div class="themes" id="themes"></div></fieldset>
+        <fieldset><legend>Écriture</legend><div class="picks" id="fonts"></div></fieldset>
+        <fieldset><legend>Dessin</legend><div class="picks own" id="illus"></div><button type="button" class="more" id="more" aria-controls="illus"></button></fieldset>
+      </div>
+      <div class="pane"><div class="opts" id="opts"></div></div>
+      <div class="sum"><div aria-live="polite"><strong id="total"></strong><span id="totalNote"></span></div><button type="button" class="btn" id="share">Copier le lien de cet essai</button></div>
+    </div>
+    <div class="stage own" id="stage"><div><div class="phone"><div class="inv" id="inv" tabindex="0" role="region" aria-label="Aperçu de l’invitation"></div></div><p>Faites défiler l’aperçu</p></div></div>
+  </div>
+</div></section>
 
 <section class="sec" id="demo"><div class="wrap feat">
   <div><h2>Essayez une vraie invitation</h2>
@@ -536,35 +565,6 @@ details p{padding-right:0}
 <section class="sec" style="padding-top:0"><div class="wrap">
   <h2>Et les petites choses qui font la fête</h2>
   <ul class="also" id="also"></ul>
-</div></section>
-
-<section class="sec tint" id="atelier"><div class="wrap">
-  <h2 data-c="Votre fête, votre style" data-p="Un style par client, sous votre nom"></h2>
-  <p class="lead" data-c="Partez d’un événement, puis changez le décor, les couleurs, l’écriture et les dessins. L’aperçu suit chaque réglage." data-p="Partez d’un décor ou de la couleur exacte du client, choisissez les rubriques et signez du nom de votre agence."></p>
-  <div class="studio">
-    <div class="ctl">
-      <div class="steps-nav" role="group" aria-label="Réglages"><button type="button" data-pane="0">L’événement</button><button type="button" data-pane="1">Le style</button><button type="button" data-pane="2">Les rubriques</button></div>
-      <div class="pane">
-        <fieldset><legend>Vous fêtez</legend><div class="kinds"></div></fieldset>
-        <div class="fields">
-          <label><span id="l1"></span><input id="n1" maxlength="16" autocomplete="off"></label>
-          <label><span id="l2"></span><input id="n2" maxlength="24" autocomplete="off"></label>
-          <label>Date<input id="date" type="date"></label>
-          <label>Lieu<input id="place" maxlength="28" autocomplete="off"></label>
-          <label class="full" data-only="planner">Votre agence, affichée à la place de Vivement<input id="agency" maxlength="30" autocomplete="off"></label>
-        </div>
-      </div>
-      <div class="pane">
-        <fieldset><legend>Décor</legend><div class="picks own" id="looks"></div></fieldset>
-        <fieldset><legend>Couleurs</legend><div class="themes" id="themes"></div></fieldset>
-        <fieldset><legend>Écriture</legend><div class="picks" id="fonts"></div></fieldset>
-        <fieldset><legend>Dessin</legend><div class="picks own" id="illus"></div><button type="button" class="more" id="more" aria-controls="illus"></button></fieldset>
-      </div>
-      <div class="pane"><div class="opts" id="opts"></div></div>
-      <div class="sum"><div aria-live="polite"><strong id="total"></strong><span id="totalNote"></span></div><button type="button" class="btn" id="share">Copier le lien de cet essai</button></div>
-    </div>
-    <div class="stage own" id="stage"><div><div class="phone"><div class="inv" id="inv" tabindex="0" role="region" aria-label="Aperçu de l’invitation"></div></div><p>Faites défiler l’aperçu</p></div></div>
-  </div>
 </div></section>
 
 <section class="sec" id="pros"><div class="wrap wide">
