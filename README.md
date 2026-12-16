@@ -1,6 +1,6 @@
 # rsvp-party
 
-Un site d'invitation animé pour une fête. Les invités répondent, voient qui vient, disent ce qu'ils ramènent et remplissent la playlist, le tout en direct, depuis leur téléphone.
+Organiser une fête, c'est courir après les réponses dans un groupe WhatsApp. rsvp-party les réunit sur un site d'invitation animé, open source et gratuit. Les invités répondent, voient qui vient, disent ce qu'ils ramènent et remplissent la playlist, le tout en direct, depuis leur téléphone.
 
 **[Voir la démo →](https://rsvp-party-demo.vercel.app)** · un anniversaire fictif, à ouvrir de préférence sur téléphone. L'admin est sur [/admin](https://rsvp-party-demo.vercel.app/admin), mot de passe `demo`.
 
@@ -36,9 +36,23 @@ Un site d'invitation animé pour une fête. Les invités répondent, voient qui 
   </tr>
 </table>
 
+## Open source ou SaaS
+
+Le même besoin, deux réponses :
+
+| | rsvp-party (ce repo) | [Vivement](https://vivement.vercel.app) |
+|---|---|---|
+| **Pour qui** | Ceux qui savent coder | Tous les autres |
+| **Comment** | On copie le code, on règle un fichier, on met en ligne soi-même | On répond à quelques questions, le site se compose en direct |
+| **Choix** | Un thème fourni, les autres à créer | Cinq types d'événements, des styles et des rubriques au choix |
+| **Prix** | Gratuit, licence MIT | Payant, tarifs d'exemple pour l'instant |
+| **État** | Prêt à utiliser | Prototype à essayer en ligne, pas encore en vente |
+
+L'histoire complète, du besoin au SaaS, est dans [l'étude de cas](https://gaumsportfolio.vercel.app/projects/vivement).
+
 ## Crée ton événement en 5 étapes
 
-Il faut un compte [Vercel](https://vercel.com) (gratuit) et son outil en ligne de commande : `npm i -g vercel`.
+Il faut savoir se servir d'un terminal, et avoir un compte [Vercel](https://vercel.com) (gratuit) et son outil en ligne de commande : `npm i -g vercel`.
 
 **1. Récupère le code**
 
@@ -116,7 +130,7 @@ Le reste (sections, réponses en direct, sondage, playlist, admin, API) est comm
 
 ## La démarche
 
-Le projet est né d'une vraie invitation d'anniversaire, avant de devenir un modèle réutilisable. Les choix viennent de là.
+Le besoin revient à chaque fête : savoir qui vient, relancer, répartir ce que chacun ramène. Une première réponse a été testée sur un vrai anniversaire, puis transformée en modèle réutilisable. Les choix viennent de là.
 
 - **Le téléphone d'abord.** Le lien circule sur WhatsApp, presque tout le monde l'ouvre sur un téléphone. Pas de survol : les effets réagissent au pouce, au scroll, à l'inclinaison et à la secousse. Le défilement doux jusqu'au formulaire a été repris pour Safari sur iPhone, qui l'interrompait.
 - **Un récit plutôt qu'une page.** Le fond suit un coucher de soleil : jaune en haut, orange au milieu, nuit étoilée à la fin. Le ciel se recalcule selon les sections actives, pour que le dégradé reste continu.
@@ -147,8 +161,11 @@ src/
 ├── app/                 pages, admin et API
 └── server/              base de données, adresse, mode démo
 db/                      schéma et réponses de démo
+landing/                 la page de présentation de Vivement
 ```
 
 ## Licence
 
-[MIT](LICENSE). Conçu par [@gowya](https://github.com/gowya).
+[MIT](LICENSE) pour le modèle d'invitation. Le dossier `landing/`, qui présente Vivement, n'est pas couvert par cette licence : tous droits réservés.
+
+Conçu par [@gowya](https://github.com/gowya).
